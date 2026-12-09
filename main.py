@@ -6,7 +6,7 @@ Writes one line - the funniest excuse for missing a deadline - to
 
 import os
 
-LINE = "I didn't miss the deadline - it knocked at midnight, saw my inbox, and quietly rescheduled itself out of respect."
+LINE = "I didn't miss the deadline - it knocked at midnight, took one look at my inbox, and politely rescheduled itself."
 
 
 def main() -> None:
